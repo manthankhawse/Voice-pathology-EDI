@@ -1,0 +1,66 @@
+[00:00:02.542] Server  LOG      ✓ Ready in 1760ms
+[00:00:05.639] Server  LOG      ○ Compiling / ...
+[00:00:15.365] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:15.365] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:15.365] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764951200169}
+[00:06:50.112] Server  LOG      ✓ Compiled in 338ms
+[00:06:50.865] Browser ERROR   uncaughtError: Assertion: Unexpected `className` prop, remove it (see <https://github.com/remarkjs/react-markdown/blob/main/changelog.md#remove-classname> for more info)
+[00:07:19.574] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:07:19.575] Server  LOG      ✓ Compiled in 148ms
+[00:07:21.591] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:07:21.591] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:07:21.591] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1764951626181}
+[00:09:13.273] Server  LOG      ✓ Compiled in 451ms
+[00:09:34.392] Server  LOG      ✓ Compiled in 256ms
+[00:09:34.569] Browser ERROR   ./frontend/app/page.tsx:124:15
+Parsing ecmascript source code failed
+  122 |             )}
+  123 |           </div>
+> 124 |         </div>
+      |               ^
+> 125 |       </main>
+      | ^^^^^^^
+  126 |
+  127 |       {toast && <Toast message={toast.message} type={toast.type} onClose={() => setToast(null)} />}
+  128 |     </div>
+
+Expected '</', got 'jsx text (
+      )'
+
+Import traces:
+  Client Component Browser:
+    ./frontend/app/page.tsx [Client Component Browser]
+    ./frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./frontend/app/page.tsx [Client Component SSR]
+    ./frontend/app/page.tsx [Server Component]
+[00:09:37.917] Server  LOG      ✓ Compiled in 474ms
+[00:09:45.224] Server  LOG      ✓ Compiled in 251ms
+[00:09:45.570] Browser ERROR   ./frontend/app/page.tsx:125:14
+Parsing ecmascript source code failed
+  123 |             )}
+  124 |           </div>
+> 125 |       </main>
+      |              ^
+> 126 |
+      | ^
+> 127 |       {toast && <Toast message={toast.message} type={toast.type} onClose={() => setToast(null)} />}
+      | ^^^^^^^
+  128 |     </div>
+  129 |   )
+  130 | }
+
+Expected '</', got 'jsx text (
+
+      )'
+
+Import traces:
+  Client Component Browser:
+    ./frontend/app/page.tsx [Client Component Browser]
+    ./frontend/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./frontend/app/page.tsx [Client Component SSR]
+    ./frontend/app/page.tsx [Server Component]
+[00:09:50.436] Server  LOG      ✓ Compiled in 3s
